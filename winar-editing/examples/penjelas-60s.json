@@ -1,0 +1,57 @@
+{
+  "title": "Kopi enak di rumah",
+  "aspect": "16:9",
+  "style": "penjelas",
+  "shots": [
+    {
+      "media_id": "ID_HASIL_AKHIR",
+      "in": 2, "out": 7,
+      "text": { "content": "Kopi kafe, dari dapur sendiri", "preset": "judul", "at": "start" },
+      "narration": { "text": "Kopi seenak ini bisa Anda buat sendiri, tanpa mesin mahal." }
+    },
+    {
+      "media_id": "ID_KOPI_PAHIT",
+      "in": 0, "out": 6,
+      "text": { "content": "Kenapa sering pahit?" },
+      "narration": { "text": "Kopi rumahan sering pahit karena airnya terlalu panas dan bubuknya terlalu halus." }
+    },
+    {
+      "media_id": "ID_BAHAN",
+      "in": 1, "out": 8,
+      "text": { "content": "Bubuk, air, dan saringan" },
+      "narration": { "text": "Siapkan lima belas gram bubuk kopi, seperempat liter air, dan saringan kertas." }
+    },
+    {
+      "media_id": "ID_AIR",
+      "in": 0, "out": 8,
+      "text": { "content": "1. Dinginkan air sebentar" },
+      "narration": { "text": "Pertama, didihkan air, lalu diamkan satu menit supaya tidak membakar bubuk kopinya." }
+    },
+    {
+      "media_id": "ID_BASAHI",
+      "in": 3, "out": 11,
+      "text": { "content": "2. Basahi, tunggu 30 detik" },
+      "narration": { "text": "Kedua, tuang sedikit air sampai semua bubuk basah, dan tunggu tiga puluh detik." }
+    },
+    {
+      "media_id": "ID_TUANG",
+      "in": 0, "out": 8,
+      "text": { "content": "3. Tuang pelan, memutar" },
+      "narration": { "text": "Ketiga, tuang sisa airnya pelan-pelan dengan gerakan memutar dari tengah ke tepi." }
+    },
+    {
+      "media_id": "ID_CANGKIR",
+      "in": 1, "out": 7,
+      "narration": { "text": "Hasilnya harum, ringan, dan tidak pahit lagi." }
+    },
+    {
+      "media_id": "ID_MINUM",
+      "in": 0, "out": 9,
+      "text": { "content": "Tunggu, basahi, tuang pelan", "preset": "sorot" },
+      "narration": { "text": "Jadi ingat tiga hal: air yang sudah diam satu menit, bubuk yang dibasahi dulu, dan tuangan yang pelan." }
+    }
+  ],
+  "music": { "media_id": "ID_MUSIK", "volume_db": -18, "duck": true },
+  "captions": { "style": "tebal" },
+  "end_card": { "text": "Coba besok pagi" }
+}
